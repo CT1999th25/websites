@@ -10,7 +10,7 @@ Next, you need to know that you can switch the current location by swiping right
 
 ## Document app not found?
 
-> The package name of Document app is `com.android.documentui`
+> The package name of Document app is `com.android.documentui`1
 
 ### Using a highly customized system
 
